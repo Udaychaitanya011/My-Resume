@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uday Chaitanya - Electronics & Communication Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* 1. Global Styles & Typography */
+        :root {
+            --primary-color: #ff6b6b; /* Bright Coral Red */
+            --secondary-color: #4ecdc4; /* Teal */
+            --accent-color: #4701e5;   /* Dark Blue/Purple for text contrast */
+            --background-light: #f7f7f7; /* Very Light Gray Background */
+            --text-dark: #333333; /* Dark Text */
+            --shadow-subtle: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-light);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #ffffff;
+            box-shadow: var(--shadow-subtle);
+            border-radius: 12px;
+        }
+
+        /* 2. Header and Contact Section */
+        header {
+            text-align: center;
+            padding-bottom: 25px;
+            background: linear-gradient(to right, var(--primary-color), #ff9a8d); /* Gradient Header */
+            margin: -30px -30px 30px -30px; /* Extend header to edges of container */
+            color: white;
+            border-radius: 12px 12px 0 0;
+            padding-top: 30px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 5px;
+            font-weight: 900;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        header p {
+            font-size: 1.3em;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-top: 0;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            font-size: 0.9em;
+            margin-top: 20px;
+            font-weight: 700;
+        }
+
+        .contact-info a, .contact-info span {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            color: var(--secondary-color);
+        }
+        
+        /* 3. Section Styling */
+        section {
+            padding: 25px 0;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: var(--accent-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 8px;
+            margin-bottom: 25px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        /* 4. Skills and List Styling */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills-list li {
+            background: var(--secondary-color);
+            color: white;
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 0.9em;
+            font-weight: 700;
+            transition: transform 0.2s, background 0.3s;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .skills-list li:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+            cursor: pointer;
+        }
+        
+        /* 5. Project and Education Details */
+        .detail-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 3px;
+            background-color: rgba(255, 107, 107, 0.05); /* Very light background for items */
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        
+        .detail-item h3 {
+            margin: 0 0 5px 0;
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 1.3em;
+        }
+
+        .detail-item p {
+            margin: 0;
+            color: var(--secondary-color);
+            font-size: 0.95em;
+        }
+        
+        .project-description {
+            list-style-type: none; /* Removing default bullet */
+            margin-top: 10px;
+            padding-left: 0;
+            font-size: 0.95em;
+        }
+        
+        .project-description li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .project-description li::before {
+            content: '»'; /* Custom bullet point */
+            color: var(--primary-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>MAHILAMURI UDAY CHAITANYA</h1>
+            <p>Electronics and Communication Engineering Student | Aspiring DevOps & Networking Professional</p>
+
+            <div class="contact-info">
+                <span>&#9990; 9849450181</span>
+                <a href="mailto:udaychaitanya011@gmail.com">&#9993; udaychaitanya011@gmail.com</a>
+                <span>&#128205; Btm Layout, Banglore</span>
+                <a href="https://linkedin.com/in/UDAYCHAITANYA" target="_blank">&#128279; LinkedIn Profile</a>
+            </div>
+        </header>
+
+        <section id="objective">
+            <h2>Career Objective</h2>
+            <p>To secure a dynamic challenging role in a growth-oriented environment where I can leverage my technical skills to contribute meaningfully to the organization's success. Committed to delivering innovative solutions while pursuing continuous learning to enhance both my career and the company's objectives.</p>
+        </section>
+        
+        <section id="skills">
+            <h2>Technical & Soft Skills</h2>
+            <ul class="skills-list">
+                <li>Networking</li>
+                <li>Devops</li>
+                <li>Linux</li>
+                <li>AWS</li>
+                <li>Python</li>
+                <li>Github</li>
+                <li>Problem-solving</li>
+                <li>Leadership</li>
+                <li>Communication</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            
+            <div class="detail-item">
+                <h3>Vehicle Safety System</h3>
+                <ul class="project-description">
+                    <li>Automated Leak Detection & Warning: Uses sensors and smart systems to rapidly detect gaseous fuel leaks in vehicles, triggering immediate safety alerts for quick response.</li>
+                    <li>Broad Safety Applications: Enhances reliability over manual methods, with critical uses in military, environmental protection, healthcare, and real-time monitoring systems.</li>
+                </ul>
+            </div>
+
+            <div class="detail-item">
+                <h3>Neural Network-Based Image Processing</h3>
+                <ul class="project-description">
+                    <li>Hybrid CNN-Based Detection: Utilizes Convolutional Neural Networks (CNNs) combined with segmentation techniques to analyze body part images and detect vitamin deficiencies by identifying visual symptoms.</li>
+                    <li>Enhanced Preprocessing for Accuracy: Applies advanced image preprocessing to highlight key features, enabling precise classification and supporting early, preventive healthcare interventions.</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="education">
+            <h2>Education</h2>
+            <div class="detail-item">
+                <h3>SAVEETHA ENGINEERING COLLEGE</h3>
+                <p>Electronics and Communication Engineering</p>
+                <p>2021 - 2025</p>
+            </div>
+            <div class="detail-item">
+                <h3>SRI CHAITANYA JUNIOR COLLEGE</h3>
+                <p>Mpc</p>
+                <p>2019 - 2021</p>
+            </div>
+        </section>
+
+        <section id="achievements">
+            <h2>Achievements & Presentations</h2>
+            <ul class="project-description">
+                <li>Presented at an international conference on "The implementation of sign language interpreter with modified RNN for speech and hearing impaired".</li>
+                <li>Presented at an international conference on "Analysis of CAD tools in VLSI Physical design".</li>
+            </ul>
+        </section>
+        
+        <section id="languages">
+            <h2>Languages</h2>
+            <ul class="skills-list">
+                <li>English: Fluent</li>
+                <li>Telugu: Fluent</li>
+                <li>Hindi: Basic</li>
+                <li>Tamil: Basic</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
